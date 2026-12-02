@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install numpy pillow
+      - name: data/*.json matches the docs
+        run: python tools/build_data.py --check
+      - name: examples build and pass the geometry checks
+        run: |
+          python examples/build_demo_kart.py
+          python examples/build_demo_drake.py
+      - name: the written models lint clean
+        run: |
+          python tools/inspect_model.py examples/out/models/entity/comet.json
+          python tools/inspect_model.py examples/out/models/entity/drake.json
+      - name: the renderer runs
+        run: python tools/preview/render_model.py examples/out/models/entity/drake.json examples/out/textures/entity/drake/drake_red.png /tmp/drake.png --views front34,side --anim examples/out/animations/drake.animation.json --clip animation.drake.spread
