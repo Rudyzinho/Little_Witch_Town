@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "lwt:ceratops",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "golden": "textures/entity/ceratops/ceratops_golden",
+        "dusk": "textures/entity/ceratops/ceratops_dusk"
+      },
+      "geometry": {
+        "default": "geometry.ceratops"
+      },
+      "animations": {
+        "walk": "animation.ceratops.walk",
+        "idle": "animation.ceratops.idle",
+        "look_at_target": "animation.ceratops.look_at_target",
+        "roar": "animation.ceratops.roar"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "math.clamp(q.modified_move_speed * 4.0, 0.0, 1.0)"
+          },
+          {
+            "look_at_target": "!q.has_rider"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.ceratops"
+      ],
+      "spawn_egg": {
+        "base_color": "#e2ac48",
+        "overlay_color": "#5c3e30"
+      },
+      "enable_attachables": false
+    }
+  }
+}

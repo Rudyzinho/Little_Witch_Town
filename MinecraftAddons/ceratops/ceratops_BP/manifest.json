@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ceratops BP",
+    "description": "A frilled riding dinosaur - behaviour",
+    "uuid": "b5799500-1d16-4604-a8c4-d76a8cc25eb6",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "5ebc4f7e-04af-46ae-94d0-50647aa0d72b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "1652309f-df0e-4870-af5d-cb3fcb22de8f",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

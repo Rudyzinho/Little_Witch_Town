@@ -1,0 +1,3 @@
+entity.lwt:ceratops.name=Ceratops
+item.spawn_egg.entity.lwt:ceratops.name=Gerar Ceratops
+action.interact.ride.ceratops=Montar

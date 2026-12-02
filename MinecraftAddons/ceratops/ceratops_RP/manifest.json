@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ceratops RP",
+    "description": "A frilled riding dinosaur - resources",
+    "uuid": "1652309f-df0e-4870-af5d-cb3fcb22de8f",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "21e1f1b2-3340-4351-a444-33d6262952e8",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "b5799500-1d16-4604-a8c4-d76a8cc25eb6",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
